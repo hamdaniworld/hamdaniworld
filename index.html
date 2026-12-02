@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAMDANIWORLD - Live TV, Drama, Courses & More</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#0a0a0a;color:#fff}
+header{position:fixed;top:0;width:100%;background:rgba(0,0,0,.9);padding:15px 5%;display:flex;justify-content:space-between;align-items:center;z-index:1000;border-bottom:2px solid #FFD700}
+.logo{font-size:26px;font-weight:900;color:#FFD700}
+.logo span{color:#fff}
+nav a{color:#fff;text-decoration:none;margin:0 10px;font-weight:600;font-size:14px}
+nav a:hover{color:#FFD700}
+.hero{margin-top:70px;padding:90px 5% 60px;text-align:center;background:radial-gradient(circle at center,#2b2100,#000 70%)}
+.hero h1{font-size:52px;line-height:1.1}
+.hero h1 span{color:#FFD700;text-shadow:0 0 25px #FFD700}
+.hero p{margin:20px auto;max-width:650px;color:#ccc;font-size:18px}
+.btn{display:inline-block;background:#FFD700;color:#000;padding:14px 28px;border-radius:30px;font-weight:800;text-decoration:none;margin:10px 5px}
+.btn2{background:transparent;color:#FFD700;border:2px solid #FFD700}
+.search{margin:30px auto;max-width:550px;display:flex;background:#1a1a1a;border:2px solid #333;border-radius:50px;overflow:hidden}
+.search input{flex:1;background:transparent;border:none;outline:none;color:#fff;padding:15px 20px;font-size:16px}
+.search button{background:#FFD700;border:none;padding:0 25px;font-weight:800;cursor:pointer}
+.section{padding:45px 5%}
+.section h2{font-size:30px;margin-bottom:8px}
+.section h2 span{color:#FFD700}
+.section p{color:#aaa;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#151515;border:1px solid #2a2a2a;border-radius:18px;overflow:hidden}
+.card:hover{border-color:#FFD700}
+.card img{width:100%;height:150px;object-fit:cover}
+.card-body{padding:18px}
+.badge{display:inline-block;background:#FFD700;color:#000;font-size:11px;font-weight:800;padding:4px 10px;border-radius:20px;margin-bottom:10px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{font-size:14px;color:#aaa;margin:0 0 12px}
+.card a{color:#FFD700;text-decoration:none;font-weight:700;font-size:14px}
+.live-dot{position:absolute;top:12px;left:12px;background:red;color:#fff;font-size:12px;font-weight:800;padding:4px 10px;border-radius:20px}
+.live{position:relative}
+.wazifa{background:linear-gradient(135deg,#0f2a1a,#0a0a0a);border:1px solid #1e5a3a;border-radius:20px;padding:30px;text-align:center}
+.wazifa h2{color:#4ade80}
+.app-banner{background:linear-gradient(90deg,#FFD700,#ff9d00);color:#000;border-radius:20px;padding:28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+footer{background:#000;border-top:1px solid #222;padding:30px 5%;text-align:center;color:#777}
+footer a{color:#FFD700;text-decoration:none}
+@media(max-width:700px){.hero h1{font-size:36px}nav{display:none}}
+</style>
+</head>
+<body>
+<header><div class="logo">HAMDANI<span>WORLD</span></div><nav><a href="#tv">Live TV</a><a href="#drama">Drama</a><a href="#course">Course</a><a href="#wazifa">Wazifa</a><a href="#apps">Apps</a><a href="#misc">Misc</a></nav></header>
+<div class="hero"><h1>WELCOME TO<br><span>HAMDANIWORLD</span></h1><p>Ek hi jagah sab kuch - Live TV, Drama, Computer Course, Wazifa, Mobile Apps aur bohat kuch. Bilkul FREE!</p><a href="#tv" class="btn">▶ Watch Live TV</a><a href="#course" class="btn btn2">Learn Computer Course</a><div class="search"><input type="text" placeholder="Search Drama, Course, Wazifa..."><button>Search</button></div></div>
+<div class="section" id="tv"><h2>📺 <span>LIVE TV</span> CHANNELS</h2><p>Pakistan ke tamam famous channels Live dekhein</p><div class="grid"><div class="card live"><span class="live-dot">● LIVE</span><img src="https://via.placeholder.com/400x200/111/FFD700?text=GEO+NEWS"><div class="card-body"><span class="badge">NEWS</span><h3>Geo News Live</h3><p>Breaking News & Headlines</p><a href="#">▶ Watch Now →</a></div></div><div class="card live"><span class="live-dot">● LIVE</span><img src="https://via.placeholder.com/400x200/111/FFD700?text=ARY+NEWS"><div class="card-body"><span class="badge">NEWS</span><h3>ARY News Live</h3><p>Live News & Talk Shows</p><a href="#">▶ Watch Now →</a></div></div><div class="card live"><span class="live-dot">● LIVE</span><img src="https://via.placeholder.com/400x200/111/FFD700?text=HUM+TV"><div class="card-body"><span class="badge">ENTERTAINMENT</span><h3>Hum TV Live</h3><p>Drama & Entertainment</p><a href="#">▶ Watch Now →</a></div></div><div class="card live"><span class="live-dot">● LIVE</span><img src="https://via.placeholder.com/400x200/111/FFD700?text=PTV+SPORTS"><div class="card-body"><span class="badge">SPORTS</span><h3>PTV Sports Live</h3><p>Cricket & Sports Live</p><a href="#">▶ Watch Now →</a></div></div></div></div>
+<div class="section" id="drama"><h2>🎬 <span>VIDEO DRAMA</span></h2><p>Latest Pakistani & Turkish Dramas</p><div class="grid"><div class="card"><img src="https://via.placeholder.com/400x200/222/fff?text=Drama+1"><div class="card-body"><span class="badge">PAKISTANI</span><h3>Tere Bin - Ep 01</h3><p>Full HD • 45 Min</p><a href="#">▶ Play Video →</a></div></div><div class="card"><img src="https://via.placeholder.com/400x200/222/fff?text=Drama+2"><div class="card-body"><span class="badge">TURKISH</span><h3>Ertugrul Ghazi - Urdu</h3><p>Full HD • Season 1</p><a href="#">▶ Play Video →</a></div></div><div class="card"><img src="https://via.placeholder.com/400x200/222/fff?text=Drama+3"><div class="card-body"><span class="badge">PAKISTANI</span><h3>Kabhi Main Kabhi Tum</h3><p>Full HD • New Episode</p><a href="#">▶ Play Video →</a></div></div><div class="card"><img src="https://via.placeholder.com/400x200/222/fff?text=Drama+4"><div class="card-body"><span class="badge">TURKISH</span><h3>Kurulus Osman</h3><p>Urdu Dubbed • HD</p><a href="#">▶ Play Video →</a></div></div></div></div>
+<div class="section" id="course"><h2>💻 <span>COMPUTER COURSE</span></h2><p>Ghar beth kar Seekhein - Bilkul FREE Courses</p><div class="grid"><div class="card"><img src="https://via.placeholder.com/400x200/0a2a5e/fff?text=MS+OFFICE"><div class="card-body"><span class="badge">BEGINNER</span><h3>MS Office Complete Course</h3><p>Word, Excel, PowerPoint - 20 Lectures</p><a href="#">Start Learning →</a></div></div><div class="card"><img src="https://via.placeholder.com/400x200/1a1a1a/FFD700?text=WEB+DEV"><div class="card-body"><span class="badge">ADVANCED</span><h3>Web Development - HTML/CSS</h3><p>Website banana seekhein - 30 Lectures</p><a href="#">Start Learning →</a></div></div><div class="card"><img src="https://via.placeholder.com/400x200/0a4a2a/fff?text=GRAPHIC+DESIGN"><div class="card-body"><span class="badge">POPULAR</span><h3>Graphic Designing</h3><p>Photoshop + Canva - 25 Lectures</p><a href="#">Start Learning →</a></div></div><div class="card"><img src="https://via.placeholder.com/400x200/4a0a0a/fff?text=VIDEO+EDITING"><div class="card-body"><span class="badge">NEW</span><h3>Video Editing Course</h3><p>CapCut + Premiere Pro</p><a href="#">Start Learning →</a></div></div></div></div>
+<div class="section" id="wazifa"><div class="wazifa"><h2>🤲 WAZIFA & DUA</h2><p style="color:#ccc;max-width:600px;margin:15px auto">Har Mushkil ka Hal - Rozana ke Wazaif, Duaein aur Islami Maloomat</p><div class="grid" style="text-align:left"><div class="card"><div class="card-body"><h3>🌙 Rizq ke liye Wazifa</h3><p>Surah Waqiah rozana parhein</p><a href="#">Parhein →</a></div></div><div class="card"><div class="card-body"><h3>❤️ Mohabbat ka Wazifa</h3><p>Jaiz maqsad ke liye</p><a href="#">Parhein →</a></div></div><div class="card"><div class="card-body"><h3>🛡️ Nazar-e-Bad ka Ilaj</h3><p>Masnoon Duain</p><a href="#">Parhein →</a></div></div><div class="card"><div class="card-body"><h3>📖 Daily Dua</h3><p>Subah Sham ki Duain</p><a href="#">Parhein →</a></div></div></div></div></div>
+<div class="section" id="apps"><h2>📱 <span>MOBILE APPLICATIONS</span></h2><p>Best Apps Download Karein</p><div class="app-banner"><div><h2>Download HamdaniWorld App</h2><p>Live TV + Drama + Course - Sab ek App me!</p></div><a href="#" class="btn" style="background:#000;color:#FFD700">⬇ DOWNLOAD APP</a></div><br><div class="grid"><div class="card"><div class="card-body"><span class="badge">APP</span><h3>Live TV App</h3><p>500+ Channels • FREE</p><a href="#">Download →</a></div></div><div class="card"><div class="card-body"><span class="badge">APP</span><h3>Drama App</h3><p>All Dramas in HD</p><a href="#">Download →</a></div></div><div class="card"><div class="card-body"><span class="badge">APP</span><h3>Quran App</h3><p>Quran with Urdu Translation</p><a href="#">Download →</a></div></div><div class="card"><div class="card-body"><span class="badge">APP</span><h3>Video Downloader</h3><p>YouTube / TikTok Downloader</p><a href="#">Download →</a></div></div></div></div>
+<div class="section" id="misc"><h2>✨ <span>MISC - AUR BHI BOHAT KUCH</span></h2><div class="grid"><div class="card"><div class="card-body"><h3>📰 Latest News</h3><p>Pakistan & World News</p><a href="#">Read →</a></div></div><div class="card"><div class="card-body"><h3>🏏 Live Cricket Score</h3><p>Ball by Ball Updates</p><a href="#">Check →</a></div></div><div class="card"><div class="card-body"><h3>🎮 Games</h3><p>Free Online Games</p><a href="#">Play →</a></div></div><div class="card"><div class="card-body"><h3>💼 Jobs</h3><p>Latest Jobs in Pakistan</p><a href="#">Apply →</a></div></div></div></div>
+<footer><h3 style="color:#FFD700">HAMDANIWORLD</h3><br><p><a href="#">About</a> | <a href="#">Contact</a> | <a href="#">Privacy Policy</a> | <a href="#">WhatsApp</a></p><br><p>© 2026 HamdaniWorld - All Rights Reserved | Made with ❤️ in Pakistan</p></footer>
+</body>
+</html>
